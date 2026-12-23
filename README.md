@@ -52,11 +52,8 @@ pip install meok-vehicle-handover-mcp
 ## Pricing
 
 - **Free** — MIT self-host
-- **Starter** — £49/mo (signed attestations + email support)
-- **Pro** — £149/mo (multi-user + dispute-pack templates)
-- **Fleet** — £799/mo (100+ vehicles/day, audit-export, SLA)
 
-[Subscribe Pro → £149/mo](https://buy.stripe.com/aFa7sNcgAdQS0ZT1Uc8k91t) · [Talk to Nick](mailto:nicholas@meok.ai)
+MEOK has no subscriptions and no tiers. [Talk to Nick](mailto:nicholas@meok.ai)
 
 ## Regulatory basis (informational — not legal advice)
 
